@@ -25,15 +25,13 @@ description: Ubuntu 重灌或新機設定時，還原 Karl 的 GNOME 深色藍�
 
 ## 1. 檢查新機並安裝
 
-全新 Ubuntu Desktop 需先登入 Ubuntu GNOME 工作階段。有其他版本時停止套用，先核對擴充套件和資料格式，不能關閉版本檢查。先儲存工作，準備兩次手動登出。第一次取得私有儲存庫時使用有讀取權限的 GitHub 帳號。
+全新 Ubuntu Desktop 需先登入 Ubuntu GNOME 工作階段。有其他版本時停止套用，先核對擴充套件和資料格式，不能關閉版本檢查。先儲存工作，準備兩次手動登出。公開儲存庫可直接下載，無須登入 GitHub。
 
 ~~~bash
 sudo apt-get update
-sudo apt-get install -y git gh curl python3-gi
-gh auth status || gh auth login --web --git-protocol https
-gh auth setup-git
+sudo apt-get install -y git curl python3-gi
 mkdir -p "$HOME/.codex/skills"
-gh repo clone KarlSideProjects/ubuntu-gnome-ui "$HOME/.codex/skills/ubuntu-gnome-ui"
+git clone https://github.com/KarlSideProjects/ubuntu-gnome-ui.git "$HOME/.codex/skills/ubuntu-gnome-ui"
 ~~~
 
 若技能已存在，跳過 clone。以下每次重登都從技能根目錄開始。
@@ -137,3 +135,7 @@ fi
 ~~~
 
 依 mission.txt 還原曾改過的鍵，例如 flatpak run --command=gsettings io.missioncenter.MissionCenter reset io.missioncenter.MissionCenter performance-selected-page 可回預設值。若備份有舊桌布或動效檔，複製回原處。此步不移除套件，不會自動復原所有變更。
+
+## 授權
+
+本專案的原創腳本、設定和文件採用 [MIT 授權](LICENSE)。此授權不涵蓋 assets/avatar.png、assets/wallpaper.png 及其中的卡娜赫拉角色。第三方軟體及擴充套件各自沿用原授權。
