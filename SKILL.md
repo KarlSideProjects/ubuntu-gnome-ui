@@ -138,4 +138,4 @@ fi
 
 ## 授權
 
-本專案的原創腳本、設定和文件採用 [MIT 授權](LICENSE)。此授權不涵蓋 assets/avatar.png、assets/wallpaper.png 及其中的卡娜赫拉角色。第三方軟體及擴充套件各自沿用原授權。
+本專案的原創腳本、設定和文件採用 [MIT 授權](LICENSE)。粉紅兔兔與白色 P 助角色版權 © kanahei。頭像與桌布均非本專案所有，不適用 MIT，詳見[圖片版權與來源](assets/README.md)。第三方軟體及擴充套件各自沿用原授權。
